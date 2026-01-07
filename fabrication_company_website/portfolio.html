@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio of completed fabrication and electrical projects.">
+    <title>Portfolio | Fabrication & Electrical Works</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="nav-wrapper">
+                <div class="logo">
+                    <img src="logo1.jpg" alt="Samarth Fabrication & Electrical" class="logo-img">
+                </div>
+                <ul class="nav-menu" id="navMenu">
+                    <li><a href="index.html" class="nav-link">Home</a></li>
+                    <li><a href="about.html" class="nav-link">About</a></li>
+                    <li><a href="services.html" class="nav-link">Services</a></li>
+                    <li><a href="portfolio.html" class="nav-link active">Portfolio</a></li>
+                    <li><a href="partners.html" class="nav-link">Partners</a></li>
+                    <li><a href="contact.html" class="nav-link">Contact</a></li>
+                    <li><a href="login.html" class="nav-link">Login</a></li>
+                    <li><a href="register.html" class="nav-link">Register</a></li>
+                </ul>
+                <div class="hamburger" id="hamburger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <header class="page-hero">
+        <div class="container">
+            <div class="breadcrumb">
+                <a href="index.html">Home</a>
+                <span>/</span>
+                <span>Portfolio</span>
+            </div>
+            <h1 class="page-title">Project Showcase</h1>
+            <p class="page-subtitle">Representative fabrication and electrical work delivered for our clients.</p>
+        </div>
+    </header>
+
+    <main>
+        <section class="portfolio">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Featured Working Products</h2>
+                    <p>These examples highlight safety, quality, and schedule discipline.</p>
+                </div>
+                <div class="portfolio-grid">
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="topfitting.jpg" alt="Warehouse mezzanine fabrication" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4>Top Fitting</h4>
+                                <p>Fitting at the top of poll.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="por1_.jpg" alt="Electrical room with panels and breakers" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4>V Cross</h4>
+                                <p>Aluiminium Cable holder, labeling, and load balancing for a cable lining.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="colour.jpg"alt="Custom staircase and railing" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4>Colouring Compressor</h4>
+                                <p>Custom steel compressor with colouring features.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="cuttingmain.jpg" alt="Industrial lighting installation" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4>Cutting Machine</h4>
+                                <p>Clamps, V cross, Top clam Cutting Machine .</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="drill.jpg" alt="Maintenance team working" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4>Drill Machine</h4>
+                                <p>Preventive maintenance and Drilling products.</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="portfolio-item">
+                        <div class="portfolio-image">
+                            <img src="por5.jpg" alt="Industrial facility electrical cabling" class="portfolio-img">
+                            <div class="portfolio-overlay">
+                                <h4>Pole Clamps</h4>
+                                <p>Clamps for holding the V cross , Top Fitting & Aluiminium cables.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Need Similar Work?</h2>
+                    <p>Tell us about your project and we’ll prepare a tailored plan.</p>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-phone"></i></div>
+                            <div class="info-text">
+                                <h4>Phone</h4>
+                                <p>+91 9834792150</p>
+                            </div>
+                        </div>
+                        <div class="info-item">
+                            <div class="info-icon"><i class="fas fa-envelope"></i></div>
+                            <div class="info-text">
+                                <h4>Email</h4>
+                                <p>devahiray123@gmail.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    <form class="contact-form" id="contactForm" action="contact_submit.php" method="POST">
+                        <input type="hidden" name="redirect" value="portfolio.html">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" rows="5" placeholder="What do you need built or installed?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Request a Quote</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Fabrication & Electrical</h3>
+                    <p>Certified fabrication and electrical teams delivering safe, reliable, and on-time projects.</p>
+                    <div class="social-links">
+                        <a href="#"><i class="fab fa-facebook"></i></a>
+                        <a href="#"><i class="fab fa-linkedin"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="portfolio.html">Portfolio</a></li>
+                        <li><a href="partners.html">Partners</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Services</h4>
+                    <ul>
+                        <li><a href="services.html">Metal Fabrication</a></li>
+                        <li><a href="services.html">Electrical Systems</a></li>
+                        <li><a href="services.html">Maintenance</a></li>
+                        <li><a href="services.html">Commercial Projects</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Contact Info</h4>
+                    <ul>
+                        <li><i class="fas fa-phone"></i> +91 9834792150</li>
+                        <li><i class="fas fa-envelope"></i> devahiray123@gmail.com</li>
+                        <li><i class="fas fa-map-marker-alt"></i> Samarth Fabrication & Electricals , Ravalgaon phata , Satana Malegaon Road , Malegaon , Nashik , 423201</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Fabrication & Electrical Works. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
+
+
+
